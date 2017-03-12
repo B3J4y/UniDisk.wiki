@@ -7,3 +7,4 @@ This wiki is a mixture of descriptions, explanations, future plans and opinions 
 # future plans
 
 # Thoughts
+[[Wortzusammensetzung]]
