@@ -18,4 +18,4 @@ The project consists of three components. The SOLR-Nutch complex that downloads 
 
 # How to use
 
-You can have a peek at our deployment: http://fleckenroller.cs.uni-potsdam.de/diskurs/#. However, we the backend is NOT ACTIVE at the moment. The website can give you an overview about the functionalities and you can enter research projects for us (We will be happy to provide you with the data we found). Please contact dehne@uni-potsdam.de for any research colloboration or projects you have that would envolve this project.
+You can have a peek at our deployment: http://fleckenroller.cs.uni-potsdam.de/diskurs/#. However, the backend is NOT ACTIVE at the moment. The website can give you an overview about the functionalities and you can enter research projects for us (We will be happy to provide you with the data we found). Please contact dehne@uni-potsdam.de for any research colloboration or projects you have that would envolve this project.
