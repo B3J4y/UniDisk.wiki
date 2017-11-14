@@ -16,7 +16,6 @@ The project consists of three components. The SOLR-Nutch complex that downloads 
 * The tomcat app is found in the crawler folder. You need to edit the properties file in webapp\WEB-INF\classes and the log4j file for your setup (enter mysql data and the configuration for your solr setup)
 * the website can be hosted at any http server with php enabled. You need to edit php/config.php and js/loadData.js (enter the domain of the server where the tomcat app is deployed)
 
-
-
-
 # How to use
+
+You can have a peek at our deployment: http://fleckenroller.cs.uni-potsdam.de/diskurs/#. However, we the backend is NOT ACTIVE at the moment. The website can give you an overview about the functionalities and you can enter research projects for us (We will be happy to provide you with the data we found). Please contact dehne@uni-potsdam.de for any research colloboration or projects you have that would envolve this project.
